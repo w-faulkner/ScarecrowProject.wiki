@@ -45,7 +45,7 @@ alt=" Scarecrow">
 &nbsp;&nbsp;&nbsp;&nbsp; The initial phase of the project focused on constructing the physical structure of the scarecrow. This began with CAD modeling and 3D printing all necessary components. To ensure structural integrity, the top and bottom plates were adhesively bonded to the central chassis of the scarecrow using super glue, allowing adequate curing time for secure attachment. For the articulation mechanism, pilot holes were drilled into each of the yoke spacers using a precision drill bit. These holes allowed for the insertion of small eye hooks, which serve as mechanical linkage points for the scarecrow’s limbs. The component initially labeled “block” in the CAD files was later renamed “yoke spacer” for clarity. The yoke assembly was then inserted and fixed into place with adhesive. A 3D-printed pin was inserted through the rear opening of the body, and the assembly components (yoke spacer, yoke, and pin cap) were sequentially mounted onto the pin. This procedure was repeated for both N20 gear motor assemblies, ensuring symmetric actuation of the limbs. Following the installation of the yoke mechanisms, the N20 gear motors were positioned into their respective motor housings and secured. Scotch yokes were then mounted onto the motor output shafts and mechanically linked to the yoke assemblies. Additional eye bolts were threaded into the pre-drilled holes on the yoke spacers to establish the attachment points for the limbs. A close-up image of the scotch yoke mechanism used can be seen in Figure 2. The limb assembly utilized 12-inch bamboo dowels, which were cut in half to form both the arms and legs. Each dowel segment had a pilot hole drilled at one end to allow for the installation of J-hooks. The dowels were inserted through designated openings on the main body, and the J-hooks were connected to the eye bolts on the yoke spacers, completing the limb articulation system. For the head unit, two LEDs were embedded into a pumpkin-shaped enclosure to simulate eyes, and a passive infrared (PIR) motion sensor was installed to detect thermal activity on top. The neck component was affixed to the bottom of the head and then bonded to the top of the main body using adhesive. A post was subsequently glued to the bottom of the body to provide additional structural support and integration with the mobile platform. To complete the assembly, Velcro strips were attached to both the main body and its removable cover. This allows the internal wiring and electronic components to be concealed while still enabling easy access for maintenance or adjustments.
 <figure>  
 <p align="left">  
-<img src="https://github.com/w-faulkner/ScarecrowProject/blob/main/Final%20Images/IMG_2493.jpg"  
+<img src="https://github.com/w-faulkner/ScarecrowProject/blob/main/Final%20Images/IMG_2493.jpg" width="504" height="672"
 alt=" Scarecrow">  
 <figcaption> <h6> Figure 2. An image of the scotch yoke mechanism used to move to arms and legs of the scarecrow. </figcaption>  
 </figure>  
@@ -86,9 +86,9 @@ alt=" Scarecrow">
  
 <figure>  
 <p align="left">  
-<img src="https://github.com/w-faulkner/ScarecrowProject/blob/main/Circuit%20Schematics/fixedcircuitbody.png"  
+<img src="https://github.com/w-faulkner/ScarecrowProject/blob/main/Circuit%20Schematics/fixedcircuitbody.png" width="767" height="562" 
 alt=" Scarecrow Body Circuit">  
-<img src="https://github.com/w-faulkner/ScarecrowProject/blob/main/Circuit%20Schematics/updatedcarbasecircuit.png"  
+<img src="https://github.com/w-faulkner/ScarecrowProject/blob/main/Circuit%20Schematics/updatedcarbasecircuit.png"  width="577" height="535"
 alt=" R.C. Car Base Circuit">  
 <figcaption> <h6> Figure 3. The wiring diagrams for the scarecrow body (top) and the R.C. car base (bottom)</figcaption>  
 </figure>  
