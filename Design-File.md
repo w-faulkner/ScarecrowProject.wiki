@@ -88,6 +88,7 @@ alt=" R.C. Car Base Circuit">
 </figure>  
 </p>  
 
-Testing
+## Testing
 Following the completion of the mechanical assembly, a series of functional tests were conducted using modular code segments. Individual test scripts were written and executed for each subsystem to validate proper operation prior to full integration. These tests included verification of LED functionality, motion detection via the PIR sensor, motor-driven limb articulation, and directional movement of the RC car. This incremental testing approach not only ensured that all individual components were operating as intended, but also facilitated the development of modular code blocks that could later be combined into the final integrated control program. By verifying the behavior of each subsystem in isolation, potential issues were identified and resolved early in the development cycle. All testing was performed using two Arduino Uno microcontrollers programmed via the Arduino IDE on a compatible laptop. This platform provided a reliable environment for compiling, uploading, and debugging code for both the scarecrow and the RC car systems.
+
 
